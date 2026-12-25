@@ -1,0 +1,83 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "adb-wireless: Pair",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "preLaunchTask": "Cargo: Build Debug",
+            "program": "${workspaceFolder}/target/debug/adb-wireless.exe",
+            "args": [
+                "pair"
+            ],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}",
+            "environment": [],
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "adb-wireless: Reverse (prompt port)",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "preLaunchTask": "Cargo: Build Debug",
+            "program": "${workspaceFolder}/target/debug/adb-wireless.exe",
+            "args": [
+                "reverse",
+                "${input:reversePortMapping}"
+            ],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}",
+            "environment": [],
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "adb-wireless: Help command",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "preLaunchTask": "Cargo: Build Debug",
+            "program": "${workspaceFolder}/target/debug/adb-wireless.exe",
+            "args": [
+                "help"
+            ],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}",
+            "environment": [],
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "adb-wireless: --help",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "preLaunchTask": "Cargo: Build Debug",
+            "program": "${workspaceFolder}/target/debug/adb-wireless.exe",
+            "args": [
+                "--help"
+            ],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}",
+            "environment": [],
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "adb-wireless: --version",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "preLaunchTask": "Cargo: Build Debug",
+            "program": "${workspaceFolder}/target/debug/adb-wireless.exe",
+            "args": [
+                "--version"
+            ],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}",
+            "environment": [],
+            "console": "integratedTerminal"
+        }
+    ],
+    "inputs": [
+        {
+            "id": "reversePortMapping",
+            "type": "promptString",
+            "description": "Mapeo en formato puerto_dispositivo:puerto_host (ejemplo: 8080:8080)"
+        }
+    ]
+}
