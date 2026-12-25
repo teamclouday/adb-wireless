@@ -12,7 +12,7 @@ use utility::{
 #[derive(Parser)]
 #[command(
     name = "adb-wireless",
-    version = "1.0",
+    version = "1.1",
     about = "CLI tool to generate QR code for adb wireless connection"
 )]
 struct Cli {
