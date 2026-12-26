@@ -2,7 +2,9 @@ use thiserror::Error;
 
 #[derive(Error, Debug)]
 pub enum CliError {
-    #[error("ADB is not found")]
+    #[error(
+        "ADB is not found. Install adb and make sure it is in PATH, or pass --adb <PATH> / set the ADB environment variable"
+    )]
     AdbNotFound,
     #[error("ADB server error. {0}")]
     AdbServerError(#[from] std::io::Error),
